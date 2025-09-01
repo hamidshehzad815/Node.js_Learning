@@ -1,0 +1,9 @@
+dbo.FaceFeatures
+
+| Column Name     | DataTypes | Allow Nulls |
+|-----------------|-----------|-------------|
+| Id              | Int       | 🗶           |
+| CustomerId      | mongoID   | 🗶           |
+| FeaturesData    | Base64    | ✔           |
+| DateModified    | DateTime  | 🗶           |
+| ModifyingCSId   | GUID      | 🗶           |

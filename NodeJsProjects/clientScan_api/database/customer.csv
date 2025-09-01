@@ -1,0 +1,11 @@
+Here is the data you provided arranged in a table format:
+
+| Column Name     | Data Types     | Allow Nulls |
+|-----------------|----------------|-------------|
+| CustomerId      | Char(15)       | No          |
+| Name            | Varchar(100)   | No          |
+| Description     | Varchar(500)   | Yes         |
+| Email           | Varchar(50)    | No          |
+| Password        | Varchar(100)   | No          |
+| ContactNumber   | Varchar(25)    | Yes         |
+| Address         | Varchar(250)   | Yes         |

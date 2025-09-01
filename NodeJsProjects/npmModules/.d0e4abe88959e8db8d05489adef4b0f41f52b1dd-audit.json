@@ -1,0 +1,20 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": ".d0e4abe88959e8db8d05489adef4b0f41f52b1dd-audit.json",
+    "files": [
+        {
+            "date": 1723834007536,
+            "name": "combine-2024-08-16.log",
+            "hash": "e59de0d8b963faed4dc6912e7bc43f8bca77c24ac024bf6db739a516513cf5d5"
+        },
+        {
+            "date": 1723834829239,
+            "name": "combine-2024-08-17.log",
+            "hash": "229ac65790e74e1252684f8c44782edeb06e1d8d3040aead44d989fdecbd909e"
+        }
+    ],
+    "hashType": "sha256"
+}

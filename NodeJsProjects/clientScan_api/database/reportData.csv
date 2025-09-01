@@ -1,0 +1,10 @@
+dbo.ReportData
+
+| Column Name   | DataTypes | Allow Nulls |
+|---------------|-----------|-------------|
+| Id            | int       | 🗶           |
+| CSId          | GUID      | 🗶           |
+| Date          | DateTime  | 🗶           |
+| DetectedCount | Int       | 🗶           |
+| RecognizedCount | Int     | 🗶           |
+| ModifiedTime  | DateTime  | 🗶           |

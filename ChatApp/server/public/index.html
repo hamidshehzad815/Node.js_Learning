@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Chat App - Immersive Experience</title>
+    <link href="style.css" rel="stylesheet" />
+
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- Socket.IO -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.2/socket.io.min.js"
+      integrity="sha512-Xm9qbB6Pu06k3PUwPj785dyTl6oHxgsv9nHp7ej7nCpAqGZT3OZpsELuCYX05DdonFpTlBpXMOxjavIAIUwr0w=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+
+    <!-- Custom Scripts -->
+    <script defer src="threejs-scene-simple.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+
+  <body>
+    <!-- 3D Mode Indicator -->
+    <div class="mode-indicator">3D IMMERSIVE MODE</div>
+
+    <!-- 3D Scene Container -->
+    <div id="scene-container">
+      <canvas id="threejs-canvas"></canvas>
+      <div class="scene-controls">
+        <button id="toggle-3d" class="control-btn">🎮 Toggle 3D View</button>
+        <button id="reset-camera" class="control-btn">📷 Reset Camera</button>
+        <button id="demo-messages" class="control-btn">✨ Demo Messages</button>
+      </div>
+    </div>
+
+    <main>
+      <form class="form-join">
+        <input
+          type="text"
+          id="name"
+          maxlength="8"
+          placeholder="Your name"
+          size="5"
+          required
+        />
+        <input
+          type="text"
+          id="room"
+          placeholder="Chat room"
+          size="5"
+          required
+        />
+        <button id="join" type="submit">Join</button>
+      </form>
+
+      <div class="chat-container">
+        <div class="chat-main">
+          <div class="view-toggle">
+            <button id="view-2d" class="view-btn active">💬 2D Chat</button>
+            <button id="view-3d" class="view-btn">🌌 3D Space</button>
+          </div>
+
+          <ul class="chat-display"></ul>
+          <p class="activity"></p>
+          <form class="form-msg">
+            <input
+              type="text"
+              id="message"
+              placeholder="Your message"
+              required
+            />
+            <button type="submit">Send</button>
+          </form>
+        </div>
+
+        <div class="sidebar">
+          <div class="sidebar-section">
+            <h3 class="sidebar-title">👥 Users</h3>
+            <p class="user-list"></p>
+          </div>
+
+          <div class="sidebar-section">
+            <h3 class="sidebar-title">🏠 Rooms</h3>
+            <p class="room-list"></p>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

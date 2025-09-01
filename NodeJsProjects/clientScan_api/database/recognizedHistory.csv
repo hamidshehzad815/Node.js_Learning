@@ -1,0 +1,12 @@
+Table Name: dbo.RecognizedHistory
+
+| Column Name    | DataTypes  | Allow Nulls |
+|----------------|------------|-------------|
+| Id             | int        | 🗶           |
+| CSId           | GUID       | 🗶           |
+| UserId         | GUID       | 🗶           |
+| StartTime      | DateTime   | 🗶           |
+| EndTime        | DateTime   | ✔           |
+| MaxMatchScore  | Int        | 🗶           |
+| MatchCount     | Int        | 🗶           |
+| FaceImageName  | Varchar(50)| 🗶           |

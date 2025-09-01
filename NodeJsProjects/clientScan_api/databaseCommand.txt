@@ -1,0 +1,1 @@
+sudo mongod --dbpath=/Users/hamidshehzad/data/db

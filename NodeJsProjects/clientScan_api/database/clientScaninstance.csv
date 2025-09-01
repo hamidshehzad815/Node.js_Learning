@@ -1,0 +1,9 @@
+Table Name: dbo.ClientScanInstances
+
+| Column Name | DataTypes    | Allow Nulls |
+|-------------|--------------|-------------|
+| CSId        | GUID         | 🗶           |
+| CustomerId  | int          | 🗶           |
+| ZoneId      | GUID         | 🗶           |
+| Name        | varchar(100) | ✔           |
+| Description | varchar(500) | ✔           |

@@ -1,0 +1,4 @@
+{
+    "jwtPrivateKey":"clientScan_PrivateKey",
+    "db":"clientScan_DB"
+}

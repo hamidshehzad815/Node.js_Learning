@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile</title>
+  </head>
+  <body>
+    <h1>User Profile</h1>
+    <p id="userInfo">Loading user information...</p>
+    <button id="logoutBtn">Logout</button>
+
+    <script>
+      async function loadUserProfile() {
+        // Make a GET request to the /api/auth/profile endpoint to get user info
+        const response = await fetch("/api/customers/profile", {
+          method: "GET",
+          headers: {
+            "Content-Type": "application/json",
+          },
+        });
+
+        if (response.ok) {
+          const data = await response.json();
+          document.getElementById(
+            "userInfo"
+          ).textContent = `Logged in as: ${data.user.name} (${data.user.email})`;
+        } else {
+          document.getElementById("userInfo").textContent =
+            "Failed to load user profile. Please log in again.";
+          setTimeout(() => {
+            window.location.href = "/index.html";
+          }, 2000);
+        }
+      }
+
+      // Add event listener for logout button
+      document
+        .getElementById("logoutBtn")
+        .addEventListener("click", async function () {
+          await fetch("/api/customers/logout", {
+            method: "POST",
+          });
+          window.location.href = "/index.html"; // Redirect to login page after logout
+        });
+
+      // Load user profile on page load
+      loadUserProfile();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+Table Name: dbo.UserImages
+
+|Column Name   |DataTypes   |Allow Nulls   |
+|------------- |----------- |------------- |
+|Id            |Int         |🗶            |
+|UserId        |GUID        |🗶            |
+|Image         |Base64      |🗶            |

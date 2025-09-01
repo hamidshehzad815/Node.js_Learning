@@ -1,0 +1,16 @@
+| Column Name                   | Data Types    | Allow Nulls |
+|------------------------------|---------------|-------------|
+| Id                           | GUID          | No          |
+| Name                         | Varchar(250)  | No          |
+| Date                         | DateTime      | Yes         |
+| ClientNotes                  | Varchar(500)  | Yes         |
+| SelfExclusionPeriodStartDate | DateTime      | Yes         |
+| SelfExclusionPeriodEndDate   | DateTime      | Yes         |
+| Email                        | Varchar(50)   | Yes         |
+| MobilePhoneNumber            | Varchar(50)   | Yes         |
+| Address                      | Varchar(250)  | Yes         |
+| DefaultImage                 | Base64        | No          |
+| UserSource                   | Int           | No          |
+| FeatureSaved                 | Bool          | No          |
+| DateCreated                  | DateTime      | No          |
+| DateModified                 | DateTime      | Yes         |  

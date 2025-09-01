@@ -1,0 +1,22 @@
+/your-app
+│
+├── /config
+│    └── passport.js          # Passport strategy & serialization config
+│    └── dotenv.js            # Environment variables loader
+│
+├── /controllers
+│    └── authController.js    # Auth-related logic (login callback, logout, profile)
+│
+├── /routes
+│    └── authRoutes.js        # Auth routes (login, callback, logout, profile)
+│
+├── /middlewares
+│    └── authMiddleware.js    # Middleware for checking authentication & roles
+│
+├── /utils
+│    └── logger.js            # Optional: logging helper
+│
+├── app.js                    # Express app setup (middleware, routes)
+├── server.js                 # Server bootstrap (app.listen)
+├── package.json
+└── .env

@@ -1,0 +1,6 @@
+Column Name  | DataTypes     | Allow Nulls
+------------------------------------------
+ZoneId       | GUID          | 🗶
+Name         | varchar(100)  | 🗶
+Description  | varchar(500)  | ✔
+Address      | varchar(250)  | ✔
